@@ -1,0 +1,18 @@
+[project]
+name = "robot-injection"
+version = "0.1.0"
+description = "Indirect prompt injection against an LLM-controlled robot arm in MuJoCo, and the plan-then-gate defence"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "imageio>=2.38.2",
+    "imageio-ffmpeg>=0.8.2",
+    "mlx-lm>=0.32.2",
+    "mujoco>=4.1.0",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
